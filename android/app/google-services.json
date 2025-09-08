@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "369443509615",
+    "project_id": "pokemon-4558b",
+    "storage_bucket": "pokemon-4558b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:369443509615:android:b2cee7c531d7ea5e56849a",
+        "android_client_info": {
+          "package_name": "com.example.pokemon_park"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfjAs9gxKtNwzj1gp-vRcTfetGqTpc9u0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
